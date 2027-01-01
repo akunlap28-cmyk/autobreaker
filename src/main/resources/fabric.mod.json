@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "autobreaker",
+  "version": "${version}",
+  "name": "Auto Breaker Utility",
+  "description": "Client-side auto breaker with block filters. Respects server rules.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["id.autobreaker.AutoBreakerMod"] },
+  "mixins": ["autobreaker.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

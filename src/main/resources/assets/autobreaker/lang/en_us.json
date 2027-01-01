@@ -1,0 +1,18 @@
+{
+  "key.category.autobreaker.main": "Auto Breaker",
+  "key.autobreaker.toggle": "Toggle Auto Breaker",
+  "key.autobreaker.menu": "Open settings",
+  "key.autobreaker.pick": "Add/remove looked-at block",
+  "key.autobreaker.hud": "Toggle HUD",
+  "autobreaker.on": "Auto Breaker: ON",
+  "autobreaker.off": "Auto Breaker: OFF",
+  "autobreaker.added": "Added: %s",
+  "autobreaker.removed": "Removed: %s",
+  "autobreaker.rejected": "Server rejected this block",
+  "autobreaker.settings": "Auto Breaker Settings",
+  "autobreaker.search": "Search block",
+  "autobreaker.pick": "Add/remove targeted",
+  "autobreaker.range": "Range: %s",
+  "autobreaker.interval": "Interval: %s ticks",
+  "autobreaker.hint": "Editing %s - type to search all blocks"
+}

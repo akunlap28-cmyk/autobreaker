@@ -1,0 +1,18 @@
+{
+  "key.category.autobreaker.main": "Auto Breaker",
+  "key.autobreaker.toggle": "Nyalakan/matikan Auto Breaker",
+  "key.autobreaker.menu": "Buka pengaturan",
+  "key.autobreaker.pick": "Tambah/hapus block yang dibidik",
+  "key.autobreaker.hud": "Tampilkan/sembunyikan HUD",
+  "autobreaker.on": "Auto Breaker: ON",
+  "autobreaker.off": "Auto Breaker: OFF",
+  "autobreaker.added": "Ditambahkan: %s",
+  "autobreaker.removed": "Dihapus: %s",
+  "autobreaker.rejected": "Server menolak block ini",
+  "autobreaker.settings": "Pengaturan Auto Breaker",
+  "autobreaker.search": "Cari block",
+  "autobreaker.pick": "Tambah/hapus bidikan",
+  "autobreaker.range": "Jangkauan: %s",
+  "autobreaker.interval": "Interval: %s tick",
+  "autobreaker.hint": "Mengedit %s - ketik untuk cari semua block"
+}
